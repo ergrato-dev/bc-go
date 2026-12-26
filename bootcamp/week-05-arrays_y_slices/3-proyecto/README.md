@@ -1,5 +1,11 @@
 # Proyecto Semana 05 — Gestor de Colección Funcional
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Contexto
 
 Un acuario científico necesita un sistema para gestionar su colección de exhibiciones. Cada exhibición tiene un identificador único, un nombre y una categoría (peces, invertebrados, reptiles, etc.).

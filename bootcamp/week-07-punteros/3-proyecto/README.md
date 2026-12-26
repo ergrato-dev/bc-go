@@ -1,5 +1,11 @@
 # Semana 07 — Proyecto: Registro con Métodos de Puntero
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## Objetivo
 
 Extender el struct de tu dominio asignado con métodos de puntero que permitan modificar el estado del receptor. Al finalizar, tu struct tendrá tanto métodos de valor (para consultar) como métodos de puntero (para actualizar).

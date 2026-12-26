@@ -1,5 +1,11 @@
 # Proyecto — Semana 06: Registro con Maps y Structs
 
+<!-- uso-ia:inicio -->
+> [!IMPORTANT]
+> **Declara el uso de IA.** Tu entrega incluye un archivo `USO-IA.md`, también si no usaste IA. Sin él
+> no se evalúa. Copia la [plantilla](../../../docs/plantillas/USO-IA.md) y lee la [política de uso de IA](../../../docs/uso-de-ia.md).
+<!-- uso-ia:fin -->
+
 ## 🎯 Objetivo
 
 Construir un sistema de registro que combine un **struct** como tipo de dato, un **slice** para mantener el orden de inserción y un **map** como índice de búsqueda O(1). Este patrón es fundamental en el desarrollo real con Go.
