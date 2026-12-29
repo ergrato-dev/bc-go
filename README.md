@@ -11,6 +11,8 @@
 
 # 🐹 Bootcamp Go Zero to Hero
 
+> 🚧 **En construcción: 8 de 20 semanas publicadas.** Hoy están disponibles las semanas 01 a 08; el resto está pendiente y su temario puede cambiar.
+
 ## 📋 Descripción
 
 Bootcamp intensivo de 20 semanas (~5 meses) enfocado en el dominio del lenguaje Go moderno. Diseñado para llevar a estudiantes de cero a Desarrollador Go Junior, con énfasis en código idiomático, herramientas oficiales del ecosistema y proyectos del mundo real.
